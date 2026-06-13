@@ -1,0 +1,77 @@
+🔹 1. Basic Git Setup
+Command	Explanation
+git --version	Check installed Git version
+git config --global user.name "Your Name"	Set Git username
+git config --global user.email "your@mail.com"	Set Git email
+________________________________________
+🔹 2. Repository Commands
+Command	Explanation
+git init	Initialize a new local repo
+git clone <repo-url>	Copy/download a remote repo to local
+________________________________________
+🔹 3. Checking Git Status
+Command	Explanation
+git status	See changed/untracked files
+git log	Show commit history
+git log --oneline --graph	Visual branch graph (very useful!)
+________________________________________
+🔹 4. Adding Files
+Command	Explanation
+git add file.txt	Add a single file to staging area
+git add .	Add all modified files
+git add -p	Stage changes part-by-part (advanced)
+________________________________________
+🔹 5. Committing
+Command	Explanation
+git commit -m "message"	Commit staged changes
+git commit -am "msg"	Add + commit in one step ( tracked files only)
+________________________________________
+🔹 6. Branching
+Command	Explanation
+git branch	Show branches
+git branch feature1	Create a branch
+git checkout feature1	Switch branch
+git checkout -b feature1	Create + switch branch
+git branch -d branchname	Delete branch
+git branch -D branchname	Force delete
+________________________________________
+🔹 7. Merging & Rebasing
+Command	Explanation
+git merge feature1	Merge feature1 into current branch
+git rebase main	Reapply commits on top of main (clean history)
+git rebase -i HEAD~3	Interactive rebase (squash commits)
+________________________________________
+🔹 8. Pushing & Pulling
+Command	Explanation
+git push	Push commits to remote
+git push -u origin branch	First-time push
+git pull	Fetch + merge
+git fetch	Only download changes (no merge)
+________________________________________
+🔹 9. Undoing Mistakes (Most Important for DevOps)
+Command	Explanation
+git restore file.txt	Undo local changes (unstaged)
+git restore --staged file.txt	Unstage a file
+git reset --soft HEAD~1	Undo commit but keep changes
+git reset --hard HEAD~1	Undo commit + delete changes
+git revert <commit>	Safely undo a commit by creating a new commit (used in production)
+________________________________________
+🔹 10. Stashing (When Switching Tasks)
+Command	Explanation
+git stash	Save uncommitted changes temporarily
+git stash pop	Reapply and remove from stash
+git stash list	Show stashes
+________________________________________
+🔹 11. Remote Repository
+Command	Explanation
+git remote -v	Show remote URLs
+git remote add origin <url>	Connect local repo to GitHub
+git remote remove origin	Remove remote connection
+________________________________________
+🔹 12. Tags (Important for Releases)
+Command	Explanation
+git tag v1.0	Create a tag
+git tag -a v1.0 -m "Release"	Annotated tag
+git push origin v1.0	Push tag
+
+
